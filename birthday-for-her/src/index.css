@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: #3d2a32;
+  background: #fff8f5;
+}
+
+.app {
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 70px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  background: linear-gradient(135deg, #fff5f4 0%, #ffe8e2 100%);
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: #c76576;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 7vw, 6.5rem);
+  line-height: 1;
+  color: #7b3f4a;
+}
+
+.intro {
+  max-width: 500px;
+  margin: 28px 0 34px;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #654952;
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 100px;
+  color: white;
+  background: #b84f64;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.button:hover {
+  background: #91384b;
+  transform: translateY(-3px);
+}
+
+.hero-image-wrap {
+  width: min(370px, 82vw);
+  aspect-ratio: 0.82;
+  padding: 12px;
+  border-radius: 180px 180px 24px 24px;
+  background: white;
+  box-shadow: 18px 18px 0 #f5c9c5;
+  transform: rotate(3deg);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 170px 170px 16px 16px;
+  object-fit: cover;
+}
+
+.about {
+  padding: 110px 10%;
+  text-align: center;
+}
+
+.about h2 {
+  margin: 0 auto 50px;
+  max-width: 680px;
+  font-size: clamp(2.3rem, 4vw, 4rem);
+  color: #7b3f4a;
+}
+
+.qualities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.quality-card {
+  padding: 36px 28px;
+  border: 1px solid #f4d9d3;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(133, 71, 80, 0.08);
+}
+
+.quality-card span {
+  font-size: 2.2rem;
+}
+
+.quality-card h3 {
+  margin: 18px 0 12px;
+  font-size: 1.55rem;
+  color: #914b5a;
+}
+
+.quality-card p {
+  margin: 0;
+  line-height: 1.7;
+  color: #725b62;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: auto;
+    padding: 80px 8%;
+    flex-direction: column-reverse;
+    gap: 45px;
+    text-align: center;
+  }
+
+  .qualities {
+    grid-template-columns: 1fr;
+  }
+}
